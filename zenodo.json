@@ -1,0 +1,8 @@
+{
+  "title": "Sphericity of the Complete Bipartite Graph",
+  "creators": [{"name": "RT"}],
+  "upload_type": "software",
+  "description": "A projection proof of Maehara's conjecture on the Euclidean sphericity of complete bipartite graphs, with a formalization in Lean 4 and Mathlib.",
+  "keywords": ["graph theory", "sphericity", "spherical codes", "Lean 4"],
+  "notes": "ChatGPT (OpenAI) assisted with proof development, formalization, verification, and writing."
+}
