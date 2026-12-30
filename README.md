@@ -1,5 +1,7 @@
 # Sphericity of the Complete Bipartite Graph
 
+[![DOI](https://zenodo.org/badge/github/1517355133.svg)](https://doi.org/10.5281/zenodo.25775784)
+
 **RT · 30 December 2026**
 
 [Paper (PDF)](Sphericity_of_the_complete_bipartite_graph.pdf) · [LaTeX source](Sphericity_of_the_complete_bipartite_graph.tex) · [Lean proof](Sphericity_of_the_complete_bipartite_graph.lean)
